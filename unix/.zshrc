@@ -6,6 +6,8 @@ export DOTNET_ROOT="$HOME/.dotnet"
 export EDITOR=nvim
 export VISUAL=nvim
 
+export REPOS="$HOME/source/repos"
+
 # Keep PATH free of duplicates when this file is re-sourced.
 typeset -U path PATH
 # Rancher Desktop's shims go first so its docker/kubectl/nerdctl win over any
@@ -13,7 +15,7 @@ typeset -U path PATH
 path=(
 	"$HOME/.rd/bin"
 	$path
-	"$HOME/source/repos/helper-scripts"
+	"$REPOS/helper-scripts"
 	"$HOME/.dotnet"
 	"$HOME/.dotnet/tools"
     "$HOME/.local/bin"
