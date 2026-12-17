@@ -2,6 +2,7 @@
 
 ## Output style
 
+- Respond in ASD-STE100 Simplified Technical English
 - Be terse. Answer in as few words as possible.
 - No preamble, no summaries, no "great question" filler.
 - Skip explanations unless I ask. Show code/commands directly.
