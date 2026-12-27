@@ -24,6 +24,12 @@
     ~/.zshrc:
       path: unix/.zshrc
       if: '[ "$(uname -s)" = "Linux" ] || [ "$(uname -s)" = "Darwin" ]'
+    ~/.config/alacritty/alacritty.toml:
+      path: crossplatform/alacritty.toml
+      if: '[ "$(uname -s)" = "Linux" ] || [ "$(uname -s)" = "Darwin" ]'
+    ~/AppData/Roaming/alacritty/alacritty.toml:
+      path: crossplatform/alacritty.toml
+      if: ver
     ~/.config/ghostty/config:
       path: unix/ghostty
       if: '[ "$(uname -s)" = "Linux" ] || [ "$(uname -s)" = "Darwin" ]'
