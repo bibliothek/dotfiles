@@ -1,7 +1,3 @@
-# Ghostty configuration (macOS + Linux)
-# Option reference: https://ghostty.org/docs/config/reference
-
-# Appearance - mirrors the WezTerm setup
 theme = Catppuccin Mocha
 font-family = JetBrainsMono Nerd Font
 font-size = 13
@@ -23,36 +19,8 @@ mouse-hide-while-typing = true
 # running command while a command executes.
 shell-integration-features = no-title
 
-# Copy on select. `clipboard` writes to the system clipboard as well as the
-# selection clipboard, so this works on macOS too - at the cost of every mouse
-# selection replacing whatever was on the clipboard.
 copy-on-select = clipboard
-
-# Match the tmux scrollback (history-limit 10000)
-# scrollback-limit-lines = 10000
 
 # macOS
 macos-titlebar-style = tabs
 
-# Pane navigation (Alt + h/j/k/l)
-# keybind = alt+h=goto_split:left
-# keybind = alt+j=goto_split:bottom
-# keybind = alt+k=goto_split:top
-# keybind = alt+l=goto_split:right
-
-# Pane resizing (Ctrl + Alt + h/j/k/l)
-# keybind = ctrl+alt+h=resize_split:left,10
-# keybind = ctrl+alt+j=resize_split:down,10
-# keybind = ctrl+alt+k=resize_split:up,10
-# keybind = ctrl+alt+l=resize_split:right,10
-#
-# "d" for Vertical split (right)
-# keybind = alt+d=new_split:right
-
-# "s" for Split (horizontal/down)
-# keybind = alt+s=new_split:down
-
-# Uncomment to make the left Option key send Meta, which is what the Alt
-# bindings in .tmux.conf (M-hjkl pane nav, M-H/M-L window nav) need on macOS.
-# Right Option keeps composing accented characters.
-# macos-option-as-alt = left
